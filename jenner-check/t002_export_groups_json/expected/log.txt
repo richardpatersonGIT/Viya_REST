@@ -1,0 +1,49 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.items
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote work.items (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library OUT uses 1 concatenated paths.
+NOTE: PROC SQL 
+
+NOTE: Table out.groups created.
+NOTE: PROC SQL statement used.
+NOTE: Fileref EXPORT assigned to ./exportgroups.json.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref export (/tmp/work/r_d50f3921eed549a6a608f383237deaf2/exportgroups.json)
+NOTE: DATA _null_ completed. Output written to fileref export (/tmp/work/r_d50f3921eed549a6a608f383237deaf2/exportgroups.json)
+NOTE: DATA _null_
+
+NOTE: Reading from fileref ./exportgroups.json (exportgroups.json)
+{
+"Version":1,
+"name":"&packagename",
+"description":"&packagedescription",
+"items":[
+"/identities/groups/grp001"
+,
+"/identities/groups/grp002"
+,
+"/identities/groups/grp003"
+,
+"/identities/groups/grp004"
+,
+"/identities/groups/grp006"
+,
+"/identities/groups/grp008"
+,
+"/identities/groups/grp010"
+]
+}
+
+NOTE: Read 20 rows from ./exportgroups.json.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

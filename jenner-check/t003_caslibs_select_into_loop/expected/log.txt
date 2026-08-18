@@ -1,0 +1,27 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.items
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote work.items (4 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table out_caslibs created.
+NOTE: Macro variable CASLIB1 = ocs_temp3
+NOTE: PROC SQL statement used.
+NOTE: sqlobs=1 caslib1=ocs_temp3
+NOTE: would GET casManagement/servers/cas-shared-default/caslibs/ocs_temp3 and write it to ocs_temp3.json
+NOTE: PROC SQL 
+
+NOTE: Macro variable ICASLIB1 = ocs_temp3
+NOTE: PROC SQL statement used.
+NOTE: import sqlobs=1
+NOTE: would DELETE then POST casManagement/servers/cas-shared-default/caslibs/ocs_temp3
+NOTE: PROC PRINT data=out_caslibs
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables

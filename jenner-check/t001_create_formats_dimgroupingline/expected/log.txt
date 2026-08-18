@@ -1,0 +1,331 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA DimGroupingLine_prod
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote DimGroupingLine_prod (5 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DimGroupingLine_acc
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote DimGroupingLine_acc (3 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MPRINT(SORTKEY):   if sorting1^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort1=input(put(DimGroupingNumber,$2.)||put(sorting1,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting2^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort2=input(put(DimGroupingNumber,$2.)||put(sorting2,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting3^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort3=input(put(DimGroupingNumber,$2.)||put(sorting3,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting4^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort4=input(put(DimGroupingNumber,$2.)||put(sorting4,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting5^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort5=input(put(DimGroupingNumber,$2.)||put(sorting5,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting6^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort6=input(put(DimGroupingNumber,$2.)||put(sorting6,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting7^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort7=input(put(DimGroupingNumber,$2.)||put(sorting7,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting8^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort8=input(put(DimGroupingNumber,$2.)||put(sorting8,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting9^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort9=input(put(DimGroupingNumber,$2.)||put(sorting9,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting10^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort10=input(put(DimGroupingNumber,$2.)||put(sorting10,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting11^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort11=input(put(DimGroupingNumber,$2.)||put(sorting11,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting12^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort12=input(put(DimGroupingNumber,$2.)||put(sorting12,z3.),10.);
+MPRINT(SORTKEY):   end;
+NOTE: DATA DimGroupingLine_prod
+
+
+NOTE: Read 5 rows from DimGroupingLine_prod.
+NOTE: Wrote DimGroupingLine_prod (5 rows, 27 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MPRINT(SORTKEY):   if sorting1^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort1=input('222'||put(DimGroupingNumber,$2.)||put(sorting1,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting2^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort2=input('222'||put(DimGroupingNumber,$2.)||put(sorting2,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting3^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort3=input('222'||put(DimGroupingNumber,$2.)||put(sorting3,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting4^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort4=input('222'||put(DimGroupingNumber,$2.)||put(sorting4,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting5^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort5=input('222'||put(DimGroupingNumber,$2.)||put(sorting5,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting6^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort6=input('222'||put(DimGroupingNumber,$2.)||put(sorting6,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting7^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort7=input('222'||put(DimGroupingNumber,$2.)||put(sorting7,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting8^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort8=input('222'||put(DimGroupingNumber,$2.)||put(sorting8,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting9^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort9=input('222'||put(DimGroupingNumber,$2.)||put(sorting9,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting10^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort10=input('222'||put(DimGroupingNumber,$2.)||put(sorting10,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting11^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort11=input('222'||put(DimGroupingNumber,$2.)||put(sorting11,z3.),10.);
+MPRINT(SORTKEY):   end;
+MPRINT(SORTKEY):   if sorting12^=0 then
+MPRINT(SORTKEY):   do;
+MPRINT(SORTKEY):   sort12=input('222'||put(DimGroupingNumber,$2.)||put(sorting12,z3.),10.);
+MPRINT(SORTKEY):   end;
+NOTE: DATA DimGroupingLine_acc
+
+
+NOTE: Read 3 rows from DimGroupingLine_acc.
+NOTE: Wrote DimGroupingLine_acc (3 rows, 27 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DimGroupingLine
+
+
+NOTE: Read 5 rows from DimGroupingLine_prod.
+NOTE: Read 3 rows from DimGroupingLine_acc.
+NOTE: Wrote DimGroupingLine (8 rows, 27 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MPRINT(LOOP):   proc Sql;
+MPRINT(LOOP):   Create table grp1 as
+MPRINT(LOOP):   Select distinct
+MPRINT(LOOP):   t1.sort1 as Sorting,
+MPRINT(LOOP):   t1.Grouping1 as Grouping
+MPRINT(LOOP):   from WORK.DimGroupingLine as t1
+MPRINT(LOOP):   ;
+MPRINT(LOOP):   quit;
+MPRINT(LOOP):   proc Sql;
+MPRINT(LOOP):   Create table grp2 as
+MPRINT(LOOP):   Select distinct
+MPRINT(LOOP):   t1.sort2 as Sorting,
+MPRINT(LOOP):   t1.Grouping2 as Grouping
+MPRINT(LOOP):   from WORK.DimGroupingLine as t1
+MPRINT(LOOP):   ;
+MPRINT(LOOP):   quit;
+MPRINT(LOOP):   proc Sql;
+MPRINT(LOOP):   Create table grp3 as
+MPRINT(LOOP):   Select distinct
+MPRINT(LOOP):   t1.sort3 as Sorting,
+MPRINT(LOOP):   t1.Grouping3 as Grouping
+MPRINT(LOOP):   from WORK.DimGroupingLine as t1
+MPRINT(LOOP):   ;
+MPRINT(LOOP):   quit;
+MPRINT(LOOP):   proc Sql;
+MPRINT(LOOP):   Create table grp4 as
+MPRINT(LOOP):   Select distinct
+MPRINT(LOOP):   t1.sort4 as Sorting,
+MPRINT(LOOP):   t1.Grouping4 as Grouping
+MPRINT(LOOP):   from WORK.DimGroupingLine as t1
+MPRINT(LOOP):   ;
+MPRINT(LOOP):   quit;
+MPRINT(LOOP):   proc Sql;
+MPRINT(LOOP):   Create table grp5 as
+MPRINT(LOOP):   Select distinct
+MPRINT(LOOP):   t1.sort5 as Sorting,
+MPRINT(LOOP):   t1.Grouping5 as Grouping
+MPRINT(LOOP):   from WORK.DimGroupingLine as t1
+MPRINT(LOOP):   ;
+MPRINT(LOOP):   quit;
+MPRINT(LOOP):   proc Sql;
+MPRINT(LOOP):   Create table grp6 as
+MPRINT(LOOP):   Select distinct
+MPRINT(LOOP):   t1.sort6 as Sorting,
+MPRINT(LOOP):   t1.Grouping6 as Grouping
+MPRINT(LOOP):   from WORK.DimGroupingLine as t1
+MPRINT(LOOP):   ;
+MPRINT(LOOP):   quit;
+MPRINT(LOOP):   proc Sql;
+MPRINT(LOOP):   Create table grp7 as
+MPRINT(LOOP):   Select distinct
+MPRINT(LOOP):   t1.sort7 as Sorting,
+MPRINT(LOOP):   t1.Grouping7 as Grouping
+MPRINT(LOOP):   from WORK.DimGroupingLine as t1
+MPRINT(LOOP):   ;
+MPRINT(LOOP):   quit;
+MPRINT(LOOP):   proc Sql;
+MPRINT(LOOP):   Create table grp8 as
+MPRINT(LOOP):   Select distinct
+MPRINT(LOOP):   t1.sort8 as Sorting,
+MPRINT(LOOP):   t1.Grouping8 as Grouping
+MPRINT(LOOP):   from WORK.DimGroupingLine as t1
+MPRINT(LOOP):   ;
+MPRINT(LOOP):   quit;
+MPRINT(LOOP):   proc Sql;
+MPRINT(LOOP):   Create table grp9 as
+MPRINT(LOOP):   Select distinct
+MPRINT(LOOP):   t1.sort9 as Sorting,
+MPRINT(LOOP):   t1.Grouping9 as Grouping
+MPRINT(LOOP):   from WORK.DimGroupingLine as t1
+MPRINT(LOOP):   ;
+MPRINT(LOOP):   quit;
+MPRINT(LOOP):   proc Sql;
+MPRINT(LOOP):   Create table grp10 as
+MPRINT(LOOP):   Select distinct
+MPRINT(LOOP):   t1.sort10 as Sorting,
+MPRINT(LOOP):   t1.Grouping10 as Grouping
+MPRINT(LOOP):   from WORK.DimGroupingLine as t1
+MPRINT(LOOP):   ;
+MPRINT(LOOP):   quit;
+MPRINT(LOOP):   proc Sql;
+MPRINT(LOOP):   Create table grp11 as
+MPRINT(LOOP):   Select distinct
+MPRINT(LOOP):   t1.sort11 as Sorting,
+MPRINT(LOOP):   t1.Grouping11 as Grouping
+MPRINT(LOOP):   from WORK.DimGroupingLine as t1
+MPRINT(LOOP):   ;
+MPRINT(LOOP):   quit;
+MPRINT(LOOP):   proc Sql;
+MPRINT(LOOP):   Create table grp12 as
+MPRINT(LOOP):   Select distinct
+MPRINT(LOOP):   t1.sort12 as Sorting,
+MPRINT(LOOP):   t1.Grouping12 as Grouping
+MPRINT(LOOP):   from WORK.DimGroupingLine as t1
+MPRINT(LOOP):   ;
+MPRINT(LOOP):   quit;
+NOTE: PROC SQL 
+
+NOTE: Table grp1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table grp2 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table grp3 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table grp4 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table grp5 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table grp6 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table grp7 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table grp8 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table grp9 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table grp10 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table grp11 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table grp12 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=DimGroupingLine
+
+NOTE: PROC PRINT completed: 8 observations printed, 27 variables
+NOTE: DATA WORK._EG_CFMT
+
+
+NOTE: Read 8 rows from WORK.GRP1.
+NOTE: Wrote WORK._EG_CFMT (9 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: CNTLIN: Loaded 9 format entries from WORK._EG_CFMT
+NOTE: PROC SQL 
+
+NOTE: Table WORK._EG_CFMT has been dropped.
+NOTE: PROC SQL statement used.
+NOTE: DATA WORK._EG_CFMT
+
+
+NOTE: Read 8 rows from WORK.GRP2.
+NOTE: Wrote WORK._EG_CFMT (9 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: CNTLIN: Loaded 9 format entries from WORK._EG_CFMT
+NOTE: PROC SQL 
+
+NOTE: Table WORK._EG_CFMT has been dropped.
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to Generated format catalog (dim1grp, dim2grp).
+NOTE: PROC FORMAT library=WORK
+
+NOTE: DATA show_fmt
+
+
+NOTE: Read 5 rows from DimGroupingLine_prod.
+NOTE: Wrote show_fmt (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=show_fmt
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables

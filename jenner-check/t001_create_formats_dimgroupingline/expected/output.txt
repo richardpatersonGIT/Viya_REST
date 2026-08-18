@@ -1,0 +1,45 @@
+                                         DimGroupingLine after sortkey encoding
+
+  Obs  DimGroupingNumber  Grouping1  Grouping2  Grouping3  Grouping4  Grouping5  Grouping6  Grouping7  Grouping8  Grouping9  Grouping10  Grouping11  Grouping12  sorting1  sorting2       sort1       sort2       sort3       sort4       sort5       sort6       sort7       sort8       sort9      sort10      sort11      sort12
+    1  01                 Revenue    Sales                                                                                                                              1         1        1001        1001           .           .           .           .           .           .           .           .           .           .
+    2  02                 Revenue    Services                                                                                                                           2         2        2002        2002           .           .           .           .           .           .           .           .           .           .
+    3  03                 Cost       COGS                                                                                                                               1         3        3001        3003           .           .           .           .           .           .           .           .           .           .
+    4  04                 Cost       Opex                                                                                                                               2         4        4002        4004           .           .           .           .           .           .           .           .           .           .
+    5  05                 Other      Misc                                                                                                                               0         5           .        5005           .           .           .           .           .           .           .           .           .           .
+    6  50                 Revenue    Sales                                                                                                                              1         1    22250001    22250001           .           .           .           .           .           .           .           .           .           .
+    7  51                 Revenue    Services                                                                                                                           2         2    22251002    22251002           .           .           .           .           .           .           .           .           .           .
+    8  52                 Cost       COGS                                                                                                                               1         3    22252001    22252003           .           .           .           .           .           .           .           .           .           .
+
+The FORMAT Procedure
+Format Name: DIM1GRP
+    Start            End    Label
+     1001           1001    Revenue
+     2002           2002    Revenue
+     3001           3001    Cost
+     4002           4002    Cost
+      LOW           HIGH    Other
+ 22250001       22250001    Revenue
+ 22251002       22251002    Revenue
+ 22252001       22252001    Cost
+    OTHER          OTHER    Not Specified
+
+Format Name: DIM2GRP
+    Start            End    Label
+     1001           1001    Sales
+     2002           2002    Services
+     3003           3003    COGS
+     4004           4004    Opex
+     5005           5005    Misc
+ 22250001       22250001    Sales
+ 22251002       22251002    Services
+ 22252003       22252003    COGS
+    OTHER          OTHER    Not Specified
+                                   sort1/sort2 rendered through the generated formats
+
+  Obs       sort1       sort2         label1    label2
+    1        1001        1001  Revenue        Sales
+    2        2002        2002  Revenue        Services
+    3        3001        3003  Cost           COGS
+    4        4002        4004  Cost           Opex
+    5           .        5005  Not Specified  Misc
+

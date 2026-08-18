@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_export_groups_json",
+  "source_file": "Export_Groups.sas",
+  "source_blob_sha": "399d382f812de82425041d2a20c3d563f6033922",
+  "source_commit": "d7134efb2a23ada66b464dfe8c141ce87a11ffa0",
+  "notes": "Reuses the PROC SQL filter (providerid='local') and the DATA _NULL_ JSON-writing loop from %exportGroups verbatim, renamed to %exportGroupsFromTable and parameterized to take a table instead of doing the live PROC HTTP call against a Viya /identities/groups endpoint. Substituted a 10-row mock 'items' table shaped like the real JSON response (id, name, providerid) for the HTTP result; the sas-admin-CLI-ready export JSON it produces, including the literal unresolved &packagename/&packagedescription placeholders, matches what the original macro would emit."
+}
