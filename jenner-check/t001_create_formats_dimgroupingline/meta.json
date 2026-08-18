@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_create_formats_dimgroupingline",
+  "source_file": "Create_formats.sas",
+  "source_blob_sha": "f4e0aafde39912e341014879aa09156d4daa3ebe",
+  "source_commit": "d7134efb2a23ada66b464dfe8c141ce87a11ffa0",
+  "notes": "Reuses the author's %sortkey and %loop macros verbatim, plus the DATA _EG_CFMT / PROC FORMAT CNTLIN / PROC SQL DROP TABLE pattern for the first two of the twelve 'Create Format DIMnGRP' nodes. Substituted a small inline DimGroupingLine_prod/_acc DATALINES table for the original external LIBNAMEs MACPRD/MACOACC, and PROC FORMAT LIBRARY=WORK for the original APFMTLIB path. Verifies the generated dim1grp/dim2grp formats by applying them with PUT() and printing the labeled result."
+}

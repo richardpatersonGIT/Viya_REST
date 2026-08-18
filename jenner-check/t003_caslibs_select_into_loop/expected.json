@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T02:30:00Z",
+  "_captured_run_id": "r_23134ba83d134b96b97bc53dc2855e63",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: sqlobs=1 caslib1=ocs_temp3",
+    "NOTE: would GET casManagement/servers/cas-shared-default/caslibs/ocs_temp3 and write it to ocs_temp3.json",
+    "NOTE: import sqlobs=1",
+    "NOTE: would DELETE then POST casManagement/servers/cas-shared-default/caslibs/ocs_temp3"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_caslibs_select_into_loop",
+  "source_file": "Export_ImportCaslibs.sas",
+  "source_blob_sha": "b39a5ef2cb1fbc498ff28898ce18734e7c9ddc3a",
+  "source_commit": "d7134efb2a23ada66b464dfe8c141ce87a11ffa0",
+  "notes": "Exercises the select-into-macro-var-list-then-%do-loop idiom shared by %exportCaslibs and %importCaslibs: PROC SQL 'select strip(name) into :caslib1-' populating &sqlobs macro variables, including the %if %bquote(&filter) NE %then where &filter; conditional WHERE clause from %importCaslibs. Substituted a 4-row mock 'items' table shaped like the real casManagement/servers/cas-shared-default/caslibs JSON response for the live PROC HTTP GET; each PROC HTTP GET/DELETE/POST call inside the %do loop is replaced with a %put trace naming the endpoint and caslib it would have hit, since those calls need a real Viya server and OAuth token."
+}
